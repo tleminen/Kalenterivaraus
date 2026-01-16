@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#FF0000</color>
+    <color name="lightred">#7B0323</color>
+    <color name="green">#4CAF50</color>
+    <color name="grey">#929E9E9E</color>
+    <color name="light">#AAFFFFFF</color>
+    <color name="blue">#8D005477</color>
+    <color name="oceanblue">#005477</color>
+    <color name="lightyellow">#9ABA8E23</color>
+    <color name="yellow">#F4B72E</color>
+    <color name="booked_date_red">#E53935</color>
+</resources>

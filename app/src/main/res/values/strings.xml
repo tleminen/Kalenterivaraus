@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">KiskoKalenteri</string>
+    <string name="varattu_aikavali">Varattu aikaväli: </string>
+    <string name="muokkaa">Muokkaa</string>
+    <string name="poista">Poista</string>
+    <string name="editText_nimi">Syötä varaajan nimi</string>
+    <string name="btn_pvmValitsin">Tee uusi varaus</string>
+    <string name="nimi">"Varauksen nimi: "</string>
+    <string name="textview">Kiskon mökin varaukset</string>
+    <string name="tv_otsikko">Varauksen tekeminen</string>
+    <string name="tv_otsikko2">Kiskon mökin varatut ajat</string>
+    <string name="btn_varatutAjat">Katsele varattuja aikoja (Kalenteri)</string>
+</resources>
